@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Untitled.kicad_pro",
+    "filename": "ornament.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -528,7 +528,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "Gerbers/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -660,8 +660,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Untitled.kicad_sch",
-        "name": "Untitled",
+        "filename": "ornament.kicad_sch",
+        "name": "ornament",
         "uuid": "ad122a0c-b528-4662-990c-752b731e3035"
       }
     ],
