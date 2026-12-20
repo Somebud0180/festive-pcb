@@ -1,0 +1,4 @@
+*.bak
+*.lck
+fp-lib-table
+.history/
